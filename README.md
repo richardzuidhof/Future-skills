@@ -1,4 +1,3 @@
-
 # Future Skills Assignment – DevOps Engineer (Modernisation)
 
 ## 🧭 Introduction
